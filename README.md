@@ -32,16 +32,16 @@ I work at IBM, based in Cairo. I design and run the platforms AI workloads sit o
 
 ### The past year
 
-[![Contributions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaseely%2Fbaseely%2Foutput%2Fstats.json&query=%24.contributions&label=contributions%2C%2012%20months&color=0969da&style=flat-square)](https://github.com/baseely)
-[![Active days](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaseely%2Fbaseely%2Foutput%2Fstats.json&query=%24.active_days&label=active%20days&color=0969da&style=flat-square)](https://github.com/baseely)
-[![Current streak](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaseely%2Fbaseely%2Foutput%2Fstats.json&query=%24.current_streak&label=current%20streak&color=0969da&style=flat-square)](https://github.com/baseely)
-[![Longest streak](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaseely%2Fbaseely%2Foutput%2Fstats.json&query=%24.longest_streak&label=longest%20streak&color=0969da&style=flat-square)](https://github.com/baseely)
-[![Merged pull requests](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaseely%2Fbaseely%2Foutput%2Fstats.json&query=%24.merged_prs&label=merged%20upstream%20PRs&color=8250df&style=flat-square)](https://github.com/search?q=author%3Abaseely+-user%3Abaseely+is%3Apr+is%3Amerged&type=pullrequests)
-[![Upstream issues](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaseely%2Fbaseely%2Foutput%2Fstats.json&query=%24.issues&label=upstream%20issues&color=1a7f37&style=flat-square)](https://github.com/search?q=author%3Abaseely+-user%3Abaseely+is%3Aissue&type=issues)
+[![Contributions](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaseely%2Fbaseely%2Frefs%2Fheads%2Foutput%2Fstats.json&query=%24.contributions&label=contributions%2C%2012%20months&color=0969da&style=flat-square)](https://github.com/baseely)
+[![Active days](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaseely%2Fbaseely%2Frefs%2Fheads%2Foutput%2Fstats.json&query=%24.active_days&label=active%20days&color=0969da&style=flat-square)](https://github.com/baseely)
+[![Current streak](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaseely%2Fbaseely%2Frefs%2Fheads%2Foutput%2Fstats.json&query=%24.current_streak&label=current%20streak&color=0969da&style=flat-square)](https://github.com/baseely)
+[![Longest streak](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaseely%2Fbaseely%2Frefs%2Fheads%2Foutput%2Fstats.json&query=%24.longest_streak&label=longest%20streak&color=0969da&style=flat-square)](https://github.com/baseely)
+[![Merged pull requests](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaseely%2Fbaseely%2Frefs%2Fheads%2Foutput%2Fstats.json&query=%24.merged_prs&label=merged%20upstream%20PRs&color=8250df&style=flat-square)](https://github.com/search?q=author%3Abaseely+-user%3Abaseely+is%3Apr+is%3Amerged&type=pullrequests)
+[![Upstream issues](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fbaseely%2Fbaseely%2Frefs%2Fheads%2Foutput%2Fstats.json&query=%24.issues&label=upstream%20issues&color=1a7f37&style=flat-square)](https://github.com/search?q=author%3Abaseely+-user%3Abaseely+is%3Aissue&type=issues)
 [![Pull Shark](https://img.shields.io/badge/achievement-Pull_Shark-59636e?style=flat-square)](https://github.com/baseely?achievement=pull-shark&tab=achievements)
 [![Quickdraw](https://img.shields.io/badge/achievement-Quickdraw-59636e?style=flat-square)](https://github.com/baseely?achievement=quickdraw&tab=achievements)
 
-![Weekly contributions over the last 12 months](https://raw.githubusercontent.com/baseely/baseely/output/contributions.svg)
+![Weekly contributions over the last 12 months](https://raw.githubusercontent.com/baseely/baseely/refs/heads/output/contributions.svg)
 
 Much of this is in private repositories, so the chart shows more than the public commit list does.
 
